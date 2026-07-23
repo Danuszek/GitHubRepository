@@ -6,6 +6,7 @@
        DATA DIVISION.
        WORKING-STORAGE SECTION.
            COPY COPY1.
+           COPY COPY2.
        PROCEDURE DIVISION.
            DISPLAY "Hello Dante!".                                      12345678
            INITIALIZE FIELD1 FIELD2.
